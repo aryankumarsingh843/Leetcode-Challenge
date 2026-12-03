@@ -5,7 +5,7 @@ public:
 
        long long sum = 0;
        long long ans = 0;
-       int i=0;
+       int i = 0;
 
        for (int j=0; j<n; j++){
         sum += nums[j];
