@@ -3,8 +3,8 @@ public:
     vector<int> majorityElement(vector<int>& nums) {
     int n = nums.size();
 
-    int cand1 = 0, cand2 = 0;
     int count1 = 0, count2 = 0;
+    int cand1 = 0, cand2 = 0;
 
     for (int i=0; i<n; i++){
         if (count1 > 0 && nums[i] == cand1) count1++;
