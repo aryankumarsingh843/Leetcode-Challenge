@@ -6,9 +6,7 @@ public:
         unordered_map<int, int> mp;
 
         for (int i=0; i<n; i++){
-            if (nums[i] % 2 == 0){
-                mp[nums[i]]++;
-            }
+            if (nums[i]%2==0) mp[nums[i]]++;
         }
 
         int maxfreq = 0;
