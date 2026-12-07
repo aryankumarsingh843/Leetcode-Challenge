@@ -9,19 +9,19 @@ public:
        }
 
        vector <pair <int, string>> ans;
+
        for (auto id=mp.begin(); id!=mp.end(); id++){
         ans.push_back({id->second, id->first});
        }
 
        sort (ans.begin(), ans.end(), [](auto &a, auto &b){
         if (a.first != b.first){
-            return a.first>b.first;
+            return a.first > b.first;
         }
         return a.second < b.second;
        });
-       
-       vector <string> result;
 
+       vector <string> result;
        for (int i=0; i<k; i++){
         result.push_back(ans[i].second);
        }
