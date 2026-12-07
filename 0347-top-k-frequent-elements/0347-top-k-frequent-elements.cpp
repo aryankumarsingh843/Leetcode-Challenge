@@ -4,15 +4,13 @@ public:
       int n = nums.size();
 
       unordered_map<int, int> mp;
-
       for (int i=0; i<n; i++){
         mp[nums[i]]++;
       }
 
       vector <pair<int, int>> ans;
-
-      for (auto it=mp.begin(); it!=mp.end(); it++){
-        ans.push_back({it->second, it->first});
+      for (auto id=mp.begin(); id!=mp.end(); id++){
+        ans.push_back({id->second, id->first});
       }
 
       sort(ans.rbegin(), ans.rend());
