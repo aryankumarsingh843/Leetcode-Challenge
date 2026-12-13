@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2765-longest-alternating-subarray](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2765-longest-alternating-subarray) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2845-count-of-interesting-subarrays](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2845-count-of-interesting-subarrays) |
+| [2848-points-that-intersect-with-cars](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2848-points-that-intersect-with-cars) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3265-count-almost-equal-pairs-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/3265-count-almost-equal-pairs-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2351-first-letter-to-appear-twice) |
 | [2404-most-frequent-even-element](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2404-most-frequent-even-element) |
 | [2845-count-of-interesting-subarrays](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2845-count-of-interesting-subarrays) |
+| [2848-points-that-intersect-with-cars](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2848-points-that-intersect-with-cars) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3265-count-almost-equal-pairs-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/3265-count-almost-equal-pairs-i) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2483-minimum-penalty-for-a-shop](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2574-left-and-right-sum-differences](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2574-left-and-right-sum-differences) |
 | [2845-count-of-interesting-subarrays](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2845-count-of-interesting-subarrays) |
+| [2848-points-that-intersect-with-cars](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2848-points-that-intersect-with-cars) |
 ## Math
 |  |
 | ------- |
