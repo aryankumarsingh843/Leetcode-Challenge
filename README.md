@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0347-top-k-frequent-elements) |
 | [0376-wiggle-subsequence](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0376-wiggle-subsequence) |
+| [0435-non-overlapping-intervals](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0628-maximum-product-of-three-numbers) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0152-maximum-product-subarray) |
 | [0376-wiggle-subsequence](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0397-integer-replacement) |
+| [0435-non-overlapping-intervals](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0650-2-keys-keyboard) |
 | [0978-longest-turbulent-subarray](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0978-longest-turbulent-subarray) |
@@ -423,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0376-wiggle-subsequence](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0397-integer-replacement) |
+| [0435-non-overlapping-intervals](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0435-non-overlapping-intervals) |
 | [0861-score-after-flipping-matrix](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0861-score-after-flipping-matrix) |
 | [0976-largest-perimeter-triangle](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0976-largest-perimeter-triangle) |
 | [0991-broken-calculator](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0991-broken-calculator) |
