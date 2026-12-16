@@ -16,7 +16,6 @@ public:
                 arrowPosition = points[i][1];
             }
         }
-
         return count;
     }
 };
