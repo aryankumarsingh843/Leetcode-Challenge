@@ -4,10 +4,10 @@ public:
     int m = firstList.size();
     int n = secondList.size();
 
-    vector <vector<int>> ans;
-
     int i=0;
     int j=0;
+
+    vector<vector<int>> ans;
 
     while (i<m && j<n){
         int start = max(firstList[i][0], secondList[j][0]);
@@ -16,7 +16,7 @@ public:
         if (start <= end){
             ans.push_back({start, end});
         }
-         if (firstList[i][1] < secondList[j][1]) i++;
+        if (firstList[i][1] <= secondList[j][1]) i++;
         else j++;
     }
     return ans;
