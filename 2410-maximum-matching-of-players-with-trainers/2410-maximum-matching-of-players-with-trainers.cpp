@@ -9,16 +9,16 @@ public:
 
     int i=0;
     int j=0;
-    int count = 0;
+    int count=0;
 
     while (i<m && j<n){
         if (players[i] <= trainers[j]){
-            count++;
             i++;
             j++;
+            count++;
         }
         else if (players[i] > trainers[j]) j++;
     }
-        return count;
+    return count;
     }
 };
