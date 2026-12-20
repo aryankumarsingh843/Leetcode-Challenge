@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0628-maximum-product-of-three-numbers) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
+| [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0844-backspace-string-compare) |
 | [0962-maximum-width-ramp](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0962-maximum-width-ramp) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -587,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0962-maximum-width-ramp](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0962-maximum-width-ramp) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
