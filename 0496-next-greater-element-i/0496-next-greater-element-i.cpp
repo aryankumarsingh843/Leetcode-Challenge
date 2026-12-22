@@ -19,11 +19,12 @@ public:
         }
         st.push(nums2[i]);
        }
-       vector <int> ans;
 
+       vector <int> ans;
        for (int i=0; i<n; i++){
         ans.push_back(mp[nums1[i]]);
        }
+
        return ans;
     }
 };
