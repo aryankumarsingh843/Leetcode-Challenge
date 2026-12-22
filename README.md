@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0692-top-k-frequent-words) |
 | [0713-subarray-product-less-than-k](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
 | [0849-maximize-distance-to-closest-person](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0849-maximize-distance-to-closest-person) |
 | [0861-score-after-flipping-matrix](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0861-score-after-flipping-matrix) |
 | [0890-find-and-replace-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0890-find-and-replace-pattern) |
@@ -569,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0844-backspace-string-compare) |
 | [0962-maximum-width-ramp](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0962-maximum-width-ramp) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
 | [0962-maximum-width-ramp](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0962-maximum-width-ramp) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
