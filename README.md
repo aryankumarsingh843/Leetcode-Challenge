@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0387-first-unique-character-in-a-string) |
+| [0402-remove-k-digits](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0412-fizz-buzz) |
 | [0520-detect-capital](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0520-detect-capital) |
 | [0556-next-greater-element-iii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0556-next-greater-element-iii) |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0376-wiggle-subsequence](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0397-integer-replacement) |
+| [0402-remove-k-digits](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0861-score-after-flipping-matrix](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0861-score-after-flipping-matrix) |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
@@ -598,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
