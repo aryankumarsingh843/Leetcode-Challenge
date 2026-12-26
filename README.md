@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0456-132-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0287-find-the-duplicate-number) |
+| [0456-132-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0456-132-pattern) |
 | [0713-subarray-product-less-than-k](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0713-subarray-product-less-than-k) |
 | [0754-reach-a-number](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0754-reach-a-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/1004-max-consecutive-ones-iii) |
@@ -573,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
@@ -602,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
@@ -633,4 +637,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0901-online-stock-span) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
