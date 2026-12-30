@@ -1,30 +1,30 @@
 class Solution {
 public:
     string removeStars(string s) {
-        int n = s.size();
+       int n = s.size();
 
-        stack <char> st;
+       stack <char> st;
 
-        for (int i=0; i<n; i++){
-            if (s[i] == '*'){
-                if (!st.empty()){
-                    st.pop();
-                }
-            }
-            else {
-                st.push(s[i]);
+       for (int i=0; i<n; i++){
+        if (s[i] == '*'){
+            if (!st.empty()){
+                st.pop();
             }
         }
-
-        string ans = "";
-
-        while (!st.empty()){
-            ans += st.top();
-            st.pop();
+        else {
+            st.push(s[i]);
         }
+       }
 
-        reverse(ans.begin(), ans.end());
+       string ans = "";
 
-        return ans;
+       while (!st.empty()){
+        ans += st.top();
+        st.pop();
+       }
+
+       reverse(ans.begin(), ans.end());
+
+       return ans;
     }
 };
