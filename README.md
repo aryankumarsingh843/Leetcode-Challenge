@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0628-maximum-product-of-three-numbers) |
+| [0682-baseball-game](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0692-top-k-frequent-words) |
 | [0713-subarray-product-less-than-k](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0724-find-pivot-index) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0844-backspace-string-compare) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -588,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0503-next-greater-element-ii) |
+| [0682-baseball-game](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/aryankumarsingh843/Leetcode-Challenge/tree/master/0901-online-stock-span) |
